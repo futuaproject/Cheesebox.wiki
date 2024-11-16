@@ -1,0 +1,1 @@
+Cheesebox is a simple Distrobox wrapper made in C++ and CMake.
